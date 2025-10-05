@@ -1,0 +1,157 @@
+* {
+  box-sizing: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-primary: #f6776c;
+  --color-primary: #fff;
+  --color-pink: #7e32b1;
+  --color-purple: pink;
+  --color-blue: rgb(91, 91, 201);
+  --primary-font: "Poppins", sans-serif;
+}
+
+body {
+  font-family: var(--primary-font);
+  font-size: 1rem;
+ 
+}
+.header-top{
+  display: flex;
+  justify-content: space-around;
+}
+
+@media screen and (max-width: 37.5em) {
+  .header-top{
+    display: none;
+  }
+  
+}
+
+.header-contact{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-icon{
+  
+ 
+  --contact-icon-size: 4rem;
+  width: var(--contact-icon-size);
+ height: var(--contact-icon-size);
+ background: linear-gradient(to right, var(--color-blue), var(--color-pink));
+ color: aqua;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+.header-contact-text{
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+.logo{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo-text{
+  text-transform: capitalize;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.nav-list{
+  display: flex;
+  list-style: none;
+  gap: 3rem;
+  border: 0.5px solid black;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 1rem;
+}
+.nav-list-item-link{
+  text-transform: uppercase;
+  font-style: 1.4rem;
+  color: var(--color-pink);
+  font-weight: 600;
+  text-decoration: none;
+  flex: content;
+}
+
+.hero-section{
+  --hero-section-gradient: rgba(0, 0, 0, 0.6);
+  height: 100vh;
+  background: linear-gradient(var(--hero-section-gradient),var(--hero-section-gradient)),url(./images/bg.jpeg);
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10rem 1rem;
+}
+
+.herotextbox{
+  width: 50%; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+ 
+}
+
+.headingherotext{
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: #fff;
+  text-transform: capitalize;
+  text-align: center;
+   border: 5rem 4rem;
+}
+@media screen and (max-width :900) {
+  .headingherotext{
+    font-size: 3rem;
+  }
+  
+}
+
+.hero-text-paragraph{
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  border-bottom: 3px solid red;
+  padding: 1rem 3rem;
+}
+.herosectiontextboxcta{
+  background-color: var(--color-pink);
+  color: var(--color-primary);
+  text-decoration: none;
+  padding: 1rem 1rem;
+  text-transform: capitalize;
+  border-radius: 7px;
+}
+.description-box{
+  padding: 5rem;
+  display: flex;
+  flex: content;
+  align-items: center;
+}
+.purpose-box{
+  display: flex;
+  align-items: center;
+}
+.text-purpose{
+  justify-content: center;
+  align-items: center;
+
+}
+.Purpose-header{
+  text-transform: capitalize;
+}
+
+  
